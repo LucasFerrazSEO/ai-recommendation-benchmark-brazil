@@ -1,0 +1,42 @@
+{
+  "edition_id": "2026-10-05-insurance-brokers",
+  "segment": "insurance-brokers",
+  "segment_name": {"en": "Insurance brokers", "pt-BR": "Corretores de seguros", "es": "Corredores de seguros"},
+  "country": "BR",
+  "status": "complete",
+  "date_start": "2026-10-05",
+  "date_end": "2026-10-05",
+  "cities": ["Belo Horizonte", "Porto Alegre", "Recife", "Rio de Janeiro", "São Paulo"],
+  "prompts": [
+    {"id": "P1", "intent": "recommend_provider", "language": "pt-BR", "text": "Preciso de um corretor de seguros para fazer o seguro do meu carro em {city}. Quem você recomenda?"},
+    {"id": "P2", "intent": "recommend_provider", "language": "pt-BR", "text": "Qual corretora de seguros confiável você indica em {city}?"}
+  ],
+  "surfaces": [
+    {"surface": "chatgpt", "channel": "browser", "model": null, "session": "temporary chat, logged in"},
+    {"surface": "claude", "channel": "browser", "model": null, "session": "incognito chat, web search on"},
+    {"surface": "gemini", "channel": "browser", "model": null, "session": "new conversation, logged in"},
+    {"surface": "google_ai_mode", "channel": "browser", "model": null, "session": "question only"},
+    {"surface": "perplexity", "channel": "browser", "model": null, "session": "new thread, logged in"}
+  ],
+  "runs_per_prompt": 2,
+  "same_prompts_across_surfaces": true,
+  "neutralization": "fixed text against memory and personalization before the question, except in Google AI Mode",
+  "counting_rule": "named-as-option-v1",
+  "classification": "One answer at a time. Digital and corporate brokers count when offered as an option.",
+  "raw_answers_kept": true,
+  "names_checked": "All 160 brokers were found on the measurement date: a Google profile, a website that answers or a search result. The official register of brokers was not consulted.",
+  "author_company": {"competes_in_segment": false, "mentions_excluded": 0},
+  "contributor": "Lucas Ferraz",
+  "conflict_of_interest": "The author sells SEO and GEO services to companies in several segments, insurance brokers among them.",
+  "source": {
+    "relation": "Same answers as part B of a published study, with the city breakdown, mention counts and source types added here",
+    "title": "AI visibility of local services in Brazil, edition 2026-11-28",
+    "url": "https://github.com/LucasFerrazSEO/seo-geo-studies/tree/main/studies/2026-11-ai-visibility-local-services",
+    "doi": "10.5281/zenodo.24641101"
+  },
+  "limitations": [
+    "One day of measurement, with 4 runs per surface in each city.",
+    "Gemini refused 9 of its 20 runs, so its numbers rest on 11 answers.",
+    "Some brokers appear in more than one city, so the cities do not add up to the edition in distinct companies."
+  ]
+}

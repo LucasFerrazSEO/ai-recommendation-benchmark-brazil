@@ -1,0 +1,28 @@
+{
+  "edition_id": "YYYY-MM-DD-segment",
+  "segment": "segment",
+  "segment_name": {"en": "", "pt-BR": "", "es": ""},
+  "country": "BR",
+  "status": "complete",
+  "date_start": "YYYY-MM-DD",
+  "date_end": "YYYY-MM-DD",
+  "cities": [],
+  "prompts": [
+    {"id": "P1", "intent": "recommend_provider", "language": "pt-BR", "text": ""}
+  ],
+  "surfaces": [
+    {"surface": "chatgpt", "channel": "browser", "model": null, "session": ""}
+  ],
+  "runs_per_prompt": 3,
+  "same_prompts_across_surfaces": true,
+  "neutralization": "",
+  "counting_rule": "named-as-option-v1",
+  "classification": "",
+  "raw_answers_kept": true,
+  "names_checked": "",
+  "author_company": {"competes_in_segment": false, "mentions_excluded": 0},
+  "contributor": "",
+  "conflict_of_interest": "",
+  "source": {"relation": "First published here", "title": "", "url": "", "doi": null},
+  "limitations": [""]
+}

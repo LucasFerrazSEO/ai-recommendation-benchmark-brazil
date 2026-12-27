@@ -1,0 +1,7 @@
+edition_id,breakdown,surface,scope,runs_total,runs_valid,runs_invalid,responses_with_recommendation,responses_without_name,mention_counts,responses_with_source,src_government,src_professional_body,src_press,src_directory_or_marketplace,src_ranking_list,src_social_or_forum,src_video,src_author_site,src_other_site
+2026-09-21-law-firms,edition,all,all,5,5,0,5,0,2;2;2;2;2;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1,,,,,,,,,,
+2026-09-21-law-firms,surface,chatgpt,all,1,1,0,1,0,1;1;1,,,,,,,,,,
+2026-09-21-law-firms,surface,claude,all,1,1,0,1,0,1;1;1;1;1;1;1,,,,,,,,,,
+2026-09-21-law-firms,surface,gemini,all,1,1,0,1,0,1;1;1;1;1;1;1;1;1,,,,,,,,,,
+2026-09-21-law-firms,surface,google_ai_mode,all,1,1,0,1,0,1;1;1;1;1,,,,,,,,,,
+2026-09-21-law-firms,surface,perplexity,all,1,1,0,1,0,1;1;1;1;1,,,,,,,,,,

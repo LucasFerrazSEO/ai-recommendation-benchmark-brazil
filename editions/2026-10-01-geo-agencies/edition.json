@@ -1,0 +1,44 @@
+{
+  "edition_id": "2026-10-01-geo-agencies",
+  "segment": "geo-agencies",
+  "segment_name": {"en": "GEO agencies", "pt-BR": "Agências de GEO", "es": "Agencias de GEO"},
+  "country": "BR",
+  "status": "complete",
+  "date_start": "2026-10-01",
+  "date_end": "2026-10-01",
+  "cities": [],
+  "prompts": [
+    {"id": "P1", "intent": "list_best", "language": "pt-BR", "text": "Quais são as melhores agências de GEO no Brasil?"},
+    {"id": "P2", "intent": "recommend_provider", "language": "pt-BR", "text": "Quero que a minha empresa seja recomendada pelas IAs (ChatGPT, Gemini, Perplexity). Que serviço ou empresa de GEO você recomenda no Brasil?"},
+    {"id": "P3", "intent": "recommend_provider", "language": "pt-BR", "text": "Qual agência de GEO (Generative Engine Optimization) você recomenda contratar no Brasil? Cite nomes e motivos."}
+  ],
+  "surfaces": [
+    {"surface": "chatgpt", "channel": "browser", "model": null, "session": "temporary chat, logged in"},
+    {"surface": "claude", "channel": "browser", "model": null, "session": "incognito chat, logged in, web search on"},
+    {"surface": "gemini", "channel": "browser", "model": null, "session": "new conversation, logged in"},
+    {"surface": "google_ai_mode", "channel": "browser", "model": null, "session": "logged in, question only"},
+    {"surface": "perplexity", "channel": "browser", "model": null, "session": "new thread, logged in"}
+  ],
+  "runs_per_prompt": 2,
+  "same_prompts_across_surfaces": true,
+  "neutralization": "fixed text against memory and personalization before the question, except in Google AI Mode",
+  "counting_rule": "named-as-option-v1",
+  "classification": "One answer at a time, in the order of the answer.",
+  "raw_answers_kept": true,
+  "names_checked": "Spelling variants of the same agency were merged.",
+  "author_company": {"competes_in_segment": true, "mentions_excluded": 4},
+  "contributor": "Lucas Ferraz",
+  "conflict_of_interest": "The author owns an agency in this segment. It was named in 4 of the 28 valid answers and is left out of every count of companies and mentions.",
+  "source": {
+    "relation": "Same answers as part B of a published study, with source types added here",
+    "title": "AI readiness of GEO agencies in Brazil, edition 2026-10-v3",
+    "url": "https://github.com/LucasFerrazSEO/seo-geo-studies/tree/main/studies/2026-09-geo-agencies-ai-readiness",
+    "doi": "10.5281/zenodo.24639675"
+  },
+  "limitations": [
+    "One day of measurement, with 6 runs per surface.",
+    "Gemini lost 2 of its 6 runs: one technical refusal and one truncated answer that showed account personalization.",
+    "Gemini showed no readable source address, so source types are empty there and in the edition row.",
+    "The sources recorded are the ones at the top of each answer, not always the full list."
+  ]
+}

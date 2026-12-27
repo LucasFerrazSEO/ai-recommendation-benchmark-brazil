@@ -1,0 +1,7 @@
+edition_id,breakdown,surface,scope,runs_total,runs_valid,runs_invalid,responses_with_recommendation,responses_without_name,mention_counts,responses_with_source,src_government,src_professional_body,src_press,src_directory_or_marketplace,src_ranking_list,src_social_or_forum,src_video,src_author_site,src_other_site
+2026-10-01-geo-agencies,edition,all,all,30,28,2,28,0,22;21;14;9;6;6;5;4;4;4;4;4;4;3;3;3;3;3;3;3;3;2;2;2;2;2;1;1;1;1;1;1;1;1;1;1;1;1;1;1;1,,,,,,,,,,
+2026-10-01-geo-agencies,surface,chatgpt,all,6,6,0,6,0,6;6;6;4;2;2;2,6,0,0,1,0,1,0,0,2,6
+2026-10-01-geo-agencies,surface,claude,all,6,6,0,6,0,6;6;3;3;3;3;3;2;2;1;1;1;1;1;1;1,6,0,0,5,3,0,0,0,0,6
+2026-10-01-geo-agencies,surface,gemini,all,6,4,2,4,0,4;3;3;3;2;1;1;1;1;1;1;1;1;1;1,,,,,,,,,,
+2026-10-01-geo-agencies,surface,google_ai_mode,all,6,6,0,6,0,4;4;3;2;2;2;2;2;2;2;2;1;1;1;1;1;1,6,0,0,3,0,0,0,0,0,6
+2026-10-01-geo-agencies,surface,perplexity,all,6,6,0,6,0,5;4;4;3;3;2;2;1;1;1;1;1;1;1;1;1,6,0,0,0,0,0,1,0,0,6

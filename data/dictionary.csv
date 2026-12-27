@@ -1,0 +1,40 @@
+variable,type,unit,description,empty_means
+edition_id,text,,"Folder of the edition in editions/, with the first day of measurement and the segment",never empty
+segment,text,,Market the question asks about,never empty
+status,text,,complete or pilot. A pilot shows what was measured and enters no comparison,never empty
+date_start,date,YYYY-MM-DD,First day of measurement,never empty
+date_end,date,YYYY-MM-DD,Last day of measurement,never empty
+breakdown,text,,"edition = every answer; surface = one AI surface, all places; city = one city, all surfaces. Do not add rows of different breakdowns",never empty
+surface,text,,"chatgpt, claude, gemini, google_ai_mode, google_aio, perplexity, or all",never empty
+channel,text,,"browser = read in the web interface; api = answer from the API with web search; app = mobile or desktop app",never empty
+model,text,,Model id returned by the API or shown on screen,not recorded or row with several surfaces
+scope,text,,"City named in the question, or all",never empty
+prompt_intent,text,,recommend_provider = asks for a recommendation; list_best = asks for the best ones,never empty
+prompts,integer,questions,Number of fixed questions in the edition,never empty
+runs_per_prompt,integer,runs,"Times each question ran per surface and, when there are cities, per city",never empty
+runs_total,integer,runs,Runs made,never empty
+runs_valid,integer,answers,Runs with a complete answer. It is the denominator of the answer metrics,never empty
+runs_invalid,integer,runs,"Technical refusal, truncated answer or answer that showed account personalization. Out of the denominator",never empty
+responses_with_recommendation,integer,answers,Valid answers that named at least one company as an option,never empty
+responses_without_name,integer,answers,Valid answers that named no company,never empty
+pct_with_recommendation,decimal,percent,responses_with_recommendation / runs_valid x 100,no valid answer
+mentions,integer,mentions,Companies named in each valid answer added up. A company counts once per answer,never empty
+companies_per_valid_response,decimal,companies,mentions / runs_valid,no valid answer
+distinct_companies,integer,companies,Different companies named in the row,never empty
+top_company_mentions,integer,mentions,Mentions of the most named company in the row. The company is never identified,pilot or fewer than 3 valid answers
+top_company_share_pct,decimal,percent,top_company_mentions / mentions x 100,pilot or fewer than 3 valid answers
+companies_for_half_of_mentions,integer,companies,Smallest number of companies that add up to half of the mentions or more,pilot or fewer than 3 valid answers
+hhi,decimal,0 to 1,Herfindahl-Hirschman index: sum of the squared shares of mentions. 1 means that a single company got every mention,pilot or fewer than 3 valid answers
+responses_with_source,integer,answers,Valid answers with at least one source address recorded,not measured on every surface of the row
+src_government,integer,answers,Valid answers that cited at least one government domain,not measured
+src_professional_body,integer,answers,"The same for professional councils and Sebrae",not measured
+src_press,integer,answers,The same for news outlets and trade press,not measured
+src_directory_or_marketplace,integer,answers,The same for directories and marketplaces of providers,not measured
+src_ranking_list,integer,answers,The same for domains made of lists or rankings,not measured
+src_social_or_forum,integer,answers,The same for social networks and forums,not measured
+src_video,integer,answers,The same for video platforms,not measured
+src_author_site,integer,answers,The same for websites of the author of this repository,not measured
+src_other_site,integer,answers,"The same for every other domain, mostly company websites. Not reviewed one by one, so the other types are a floor",not measured
+comparable_within_edition,text,,yes when every surface received the same questions,never empty
+comparability_group,text,,"Built by the script from channel, surfaces, models, runs, intents, places and counting rule. Two editions can be compared only when the group is the same",pilot or surfaces with different questions
+source_doi,text,DOI,DOI of the published study that holds the original data,first published here

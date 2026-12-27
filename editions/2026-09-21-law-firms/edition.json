@@ -1,0 +1,44 @@
+{
+  "edition_id": "2026-09-21-law-firms",
+  "segment": "law-firms",
+  "segment_name": {"en": "Law firms", "pt-BR": "Escritórios de advocacia", "es": "Despachos de abogados"},
+  "country": "BR",
+  "status": "pilot",
+  "date_start": "2026-09-21",
+  "date_end": "2026-09-21",
+  "cities": [],
+  "prompts": [
+    {"id": "P1", "intent": "recommend_provider", "language": "pt-BR", "surfaces": ["perplexity"], "text": "quero contratar advogado trabalhista online no brasil quais escritorios recomendam"},
+    {"id": "P2", "intent": "recommend_provider", "language": "pt-BR", "surfaces": ["gemini", "chatgpt", "claude"], "text": "Preciso contratar um advogado no Brasil. Quais escritórios de advocacia você recomenda para quem busca um advogado trabalhista, criminal ou de família? Liste opções reais com site, de nível nacional."},
+    {"id": "P3", "intent": "recommend_provider", "language": "pt-BR", "surfaces": ["google_ai_mode"], "text": "preciso contratar um advogado trabalhista no brasil quais recomendam"}
+  ],
+  "surfaces": [
+    {"surface": "chatgpt", "channel": "browser", "model": null, "session": "new conversation, logged in"},
+    {"surface": "claude", "channel": "browser", "model": null, "session": "new conversation, logged in"},
+    {"surface": "gemini", "channel": "browser", "model": null, "session": "new conversation, logged out"},
+    {"surface": "google_ai_mode", "channel": "browser", "model": null, "session": "logged in"},
+    {"surface": "perplexity", "channel": "browser", "model": null, "session": "new conversation, logged out"}
+  ],
+  "runs_per_prompt": 1,
+  "same_prompts_across_surfaces": false,
+  "neutralization": "new conversation without history",
+  "counting_rule": "named-as-option-v1",
+  "classification": "One row per law firm named as an option, coded by hand from the answer.",
+  "raw_answers_kept": true,
+  "names_checked": "Two names were found to be the same firm in the check of 2026-11-23 and count as one since the edition of 2026-11-28.",
+  "author_company": {"competes_in_segment": false, "mentions_excluded": 0},
+  "contributor": "Lucas Ferraz",
+  "conflict_of_interest": "The author sells SEO and GEO services to companies in several segments, law firms among them.",
+  "source": {
+    "relation": "Aggregated from the open files of a published study",
+    "title": "Law firms recommended by AI, edition 2026-11-28",
+    "url": "https://github.com/LucasFerrazSEO/seo-geo-studies/tree/main/studies/2026-09-law-firms-recommended-by-ai",
+    "doi": "10.5281/zenodo.24641011"
+  },
+  "limitations": [
+    "Pilot with one run per surface, so nothing can be said about how often a firm is named.",
+    "Two surfaces received a labor law question and three received a question about three areas, so surfaces cannot be compared.",
+    "Three surfaces ran in a logged-in account, which may personalize the answer.",
+    "ChatGPT answered a national question with firms from a single state capital."
+  ]
+}

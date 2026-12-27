@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI Recommendation Benchmark Brazil"
+abstract: "Open dataset on what AI assistants (ChatGPT, Claude, Gemini, Perplexity and Google AI Mode) answer when someone in Brazil asks which company to hire, by market and date: answers that name a company, distinct companies, concentration of mentions and types of source cited, in a single format and without company names. CC BY 4.0, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+version: 1.0.0
+date-released: "2026-12-27"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil"
+url: "https://lucasferraz.com"
+keywords:
+  - ai-recommendations
+  - ai-visibility
+  - generative-engine-optimization
+  - geo
+  - benchmark
+  - open-data
+  - brazil
+  - chatgpt
+  - gemini
+  - perplexity
