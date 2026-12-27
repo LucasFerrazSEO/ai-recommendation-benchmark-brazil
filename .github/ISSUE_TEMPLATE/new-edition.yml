@@ -1,0 +1,35 @@
+name: Propose an edition
+description: A new market, or a new measurement of a market that is already here / Nova edição
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Read CONTRIBUTING.md first. Do not write names of companies or people in this issue.
+  - type: input
+    id: market
+    attributes:
+      label: Market and date of the measurement
+      placeholder: Dentists, planned for March 2027
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design
+      description: Questions, AI assistants, channel (browser, API or app), cities and runs per question. To compare with an earlier edition, repeat its design.
+    validations:
+      required: true
+  - type: dropdown
+    id: answers
+    attributes:
+      label: Are the full answers stored?
+      options: ["Yes", "Not measured yet"]
+    validations:
+      required: true
+  - type: textarea
+    id: conflict
+    attributes:
+      label: Conflict of interest
+      description: Say so if you work for, or sell to, a company in this market, without naming it.
+    validations:
+      required: true

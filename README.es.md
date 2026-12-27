@@ -10,6 +10,8 @@ Los datos muestran cuántas respuestas nombraron una empresa, cuántas empresas 
 
 Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con datos bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
 
+![59 de 160 corredurías de seguros se nombraron una sola vez en 91 respuestas válidas](assets/mentions.es.svg)
+
 ## Contenido
 
 - [Resultados por edición](#resultados-por-edición)

@@ -10,6 +10,8 @@ The data shows how many answers named a company, how many different companies ap
 
 Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with data under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+![59 of 160 insurance brokers were named only once in 91 valid answers](assets/mentions.en.svg)
+
 ## Contents
 
 - [Results by edition](#results-by-edition)

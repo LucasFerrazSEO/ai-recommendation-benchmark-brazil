@@ -8,3 +8,5 @@ First version, with four editions:
 - GEO agencies, 2026-10-01;
 - insurance brokers, 2026-10-05;
 - website creation, 2026-11-13, first published here.
+
+The README opens with a chart drawn from the insurance broker edition by `scripts/build.py`. Issue forms cover a new edition and a correction.

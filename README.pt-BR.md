@@ -10,6 +10,8 @@ Os dados mostram quantas respostas nomearam uma empresa, quantas empresas difere
 
 Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com dados sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+![59 de 160 corretoras de seguros foram nomeadas uma vez só em 91 respostas válidas](assets/mentions.pt-BR.svg)
+
 ## Sumário
 
 - [Resultados por edição](#resultados-por-edição)

@@ -1,0 +1,18 @@
+name: Correction
+description: A number, a file or a sentence that looks wrong / Correção
+labels: [bug]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File and row
+      placeholder: data/benchmark.csv, 2026-10-05-insurance-brokers, gemini
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and how did you find it?
+      description: English, Portuguese and Spanish are fine. Do not write names of companies or people.
+    validations:
+      required: true

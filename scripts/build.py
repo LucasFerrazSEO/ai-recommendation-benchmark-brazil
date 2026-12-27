@@ -12,6 +12,7 @@ import re
 import sys
 
 import benchmark as bm
+import chart
 
 SURFACE_NAMES = {"chatgpt": "ChatGPT", "claude": "Claude", "gemini": "Gemini",
                  "google_ai_mode": "Google AI Mode", "google_aio": "Google AI Overviews",
@@ -81,13 +82,18 @@ def fill(text, blocks):
 
 
 def outputs(root=bm.ROOT):
-    editions = []
+    editions, charts = [], {}
     for folder in bm.edition_dirs(root):
         errors = bm.validate_edition(folder)
         if errors:
             raise SystemExit("%s: %s" % (folder.name, "; ".join(errors)))
         meta, _, cells = bm.load_edition(folder)
         editions.append((meta, [bm.derive(meta, row) for row in cells]))
+        if folder.name == chart.EDITION:
+            total = next(row for row in cells if row["breakdown"] == "edition")
+            counts = [int(n) for n in total["mention_counts"].split(";")]
+            charts = {"assets/mentions.%s.svg" % code: chart.draw(code, counts, int(total["runs_valid"]))
+                      for code in chart.TEXT}
     rows = [row for _, group in editions for row in group]
     buffer = io.StringIO()
     writer = csv.DictWriter(buffer, bm.BENCHMARK_COLUMNS, lineterminator="\n")
@@ -102,6 +108,7 @@ def outputs(root=bm.ROOT):
     for name, lang in LANGUAGES.items():
         if (root / name).exists():
             result[name] = fill((root / name).read_text(encoding="utf-8"), readme_blocks(editions, lang))
+    result.update(charts)
     listed = {name: text for name, text in result.items() if name.startswith("data/")}
     for path in [root / "data/dictionary.csv"] + sorted((root / "editions").glob("*/*")):
         listed[path.relative_to(root).as_posix()] = path.read_text(encoding="utf-8")
@@ -133,6 +140,7 @@ def main(arguments):
             continue
         stale.append(name)
         if "--check" not in arguments:
+            path.parent.mkdir(exist_ok=True)
             path.write_bytes(text.encode("utf-8"))
     print("out of date: " + ", ".join(stale) if stale else "up to date")
     return 1 if stale and "--check" in arguments else 0
