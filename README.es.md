@@ -2,13 +2,13 @@
 
 # Benchmark de recomendación por IA en Brasil
 
-[![Datos: CC BY 4.0](https://img.shields.io/badge/Datos-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
+[![Datos: CC BY 4.0](https://img.shields.io/badge/Datos-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE-CODE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25694111.svg)](https://doi.org/10.5281/zenodo.25694111) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
 
 Datos abiertos sobre **lo que responden los asistentes de IA cuando alguien en Brasil pregunta qué empresa contratar**. Cada edición cubre un segmento en una fecha, en ChatGPT, Claude, Gemini, Perplexity y Google AI Mode, y todas usan las mismas columnas.
 
 Los datos muestran cuántas respuestas nombraron una empresa, cuántas empresas distintas aparecieron, cuánto se concentraron las menciones y qué tipos de fuente se citaron. No se nombra a ninguna empresa ni persona.
 
-Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con datos bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con datos bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, use el DOI [10.5281/zenodo.25694111](https://doi.org/10.5281/zenodo.25694111), que siempre lleva a la versión más reciente, o **Cite this repository** en GitHub (`CITATION.cff`).
 
 ![59 de 160 corredurías de seguros se nombraron una sola vez en 91 respuestas válidas](assets/mentions.es.svg)
 

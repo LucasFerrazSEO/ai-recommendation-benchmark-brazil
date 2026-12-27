@@ -2,13 +2,13 @@
 
 # AI Recommendation Benchmark Brazil
 
-[![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
+[![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE-CODE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25694111.svg)](https://doi.org/10.5281/zenodo.25694111) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
 
 An open dataset on **what AI assistants answer when someone in Brazil asks which company to hire**. Each edition covers one market on one date, across ChatGPT, Claude, Gemini, Perplexity and Google AI Mode, and every edition uses the same columns.
 
 The data shows how many answers named a company, how many different companies appeared, how concentrated the mentions were and what types of source were cited. No company or person is named.
 
-Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with data under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with data under CC BY 4.0 and code under the MIT license. To cite it, use the DOI [10.5281/zenodo.25694111](https://doi.org/10.5281/zenodo.25694111), which always leads to the latest version, or **Cite this repository** on GitHub (`CITATION.cff`).
 
 ![59 of 160 insurance brokers were named only once in 91 valid answers](assets/mentions.en.svg)
 

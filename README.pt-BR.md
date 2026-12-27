@@ -2,13 +2,13 @@
 
 # Benchmark de recomendação por IA no Brasil
 
-[![Dados: CC BY 4.0](https://img.shields.io/badge/Dados-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
+[![Dados: CC BY 4.0](https://img.shields.io/badge/Dados-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE-CODE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25694111.svg)](https://doi.org/10.5281/zenodo.25694111) [![validate](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/ai-recommendation-benchmark-brazil/actions/workflows/validate.yml)
 
 Dados abertos sobre **o que os assistentes de IA respondem quando alguém no Brasil pergunta qual empresa contratar**. Cada edição cobre um segmento em uma data, no ChatGPT, Claude, Gemini, Perplexity e Google AI Mode, e todas usam as mesmas colunas.
 
 Os dados mostram quantas respostas nomearam uma empresa, quantas empresas diferentes apareceram, quanto as menções se concentraram e que tipos de fonte foram citados. Nenhuma empresa ou pessoa é nomeada.
 
-Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com dados sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com dados sob CC BY 4.0 e código sob a licença MIT. Para citar, use o DOI [10.5281/zenodo.25694111](https://doi.org/10.5281/zenodo.25694111), que sempre leva à versão mais recente, ou **Cite this repository** no GitHub (`CITATION.cff`).
 
 ![59 de 160 corretoras de seguros foram nomeadas uma vez só em 91 respostas válidas](assets/mentions.pt-BR.svg)
 
